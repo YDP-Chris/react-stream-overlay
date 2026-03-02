@@ -1,0 +1,55 @@
+{
+  "name": "React Stream Overlay",
+  "version": "1.0.0",
+  "description": "Free, open-source streaming overlay system that runs locally and integrates with OBS Studio",
+  "category": "Streaming Tools",
+  "buildDate": "2026-03-02",
+  "technologies": [
+    "React 18",
+    "Vite",
+    "Tailwind CSS",
+    "react-draggable",
+    "lucide-react"
+  ],
+  "features": [
+    "Free alternative to Streamlabs ($10-25/month savings)",
+    "OBS Browser Source integration",
+    "Drag & drop component positioning",
+    "Scrolling chat display with customizable styling",
+    "Alert notifications for follows, subs, donations",
+    "Webcam frame overlay with customizable borders",
+    "Local storage persistence",
+    "Privacy-focused (local-only processing)",
+    "Mobile-responsive configuration interface",
+    "Demo mode for testing"
+  ],
+  "problem": "Content creators pay $10-25/month for basic streaming overlays from services like Streamlabs, creating barriers for new streamers and raising privacy concerns with cloud processing.",
+  "solution": "Open-source React overlay system that runs locally, provides professional overlay capabilities, and saves streamers $120+ annually.",
+  "target_audience": "Twitch/YouTube streamers, content creators, indie game streamers",
+  "value_proposition": "Replace expensive subscription services with a free, customizable, privacy-focused solution",
+  "setup_time": "Under 10 minutes from download to working overlay",
+  "pricing_advantage": {
+    "streamlabs": "$10-25/month",
+    "stream_elements": "$10-15/month",
+    "react_stream_overlay": "$0/month"
+  },
+  "usage": {
+    "development": "npm run dev",
+    "build": "npm run build",
+    "config_url": "http://localhost:3000?config=true",
+    "overlay_url": "http://localhost:3000?mode=overlay",
+    "obs_setup": "Add Browser Source with overlay URL, 1920x1080 resolution"
+  },
+  "requirements": {
+    "obs_studio": "Any version with Browser Source support",
+    "browser": "Chrome, Firefox, Safari, Edge",
+    "nodejs": "18.0.0 or higher"
+  },
+  "components": {
+    "chat_overlay": "Scrolling message display with timestamps and user colors",
+    "alert_system": "Animated notifications for stream events",
+    "webcam_frame": "Customizable border overlay for camera",
+    "settings_panel": "Full configuration interface with live preview"
+  },
+  "development_notes": "Built using Agent SDK with spec-driven development. All components are functional with real state management, not mock data generators."
+}

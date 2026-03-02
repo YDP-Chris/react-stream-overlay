@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>React Stream Overlay</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: Inter, system-ui, -apple-system, sans-serif;
+      }
+
+      /* Ensure transparent background for overlay mode */
+      .overlay-mode {
+        background: transparent !important;
+      }
+
+      /* Hide scrollbars in overlay mode */
+      .overlay-mode::-webkit-scrollbar {
+        display: none;
+      }
+
+      .overlay-mode {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
